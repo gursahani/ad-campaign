@@ -1,3 +1,5 @@
+# Campaign Generator
+
 This project is a **Campaign Generator** application built with Next.js, React, and Tailwind CSS. It leverages Google's Gemini AI to generate marketing ad creatives based on user-provided configuration and assets.
 
 ## How It Works
