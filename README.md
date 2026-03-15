@@ -34,7 +34,7 @@ Follow these instructions to get a local copy up and running.
 
 1. Clone the repository:
    ```bash
-   git clone git remote add origin https://github.com/gursahani/ad-campaign.git
+   git clone https://github.com/gursahani/ad-campaign.git
    cd ad-campaign
    ```
 
